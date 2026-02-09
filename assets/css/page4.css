@@ -1,0 +1,18 @@
+.pink-circle {
+    outline: none;
+    border: none;
+    
+    width: 600px;             /* circle size */
+    height: 600px;
+    border-radius: 50%;       /* makes it a circle */
+  
+    background: pink;         /* color */
+    z-index: -1;              /* behind other content */
+  }
+
+  .pink-circle:hover {
+    filter: blur(40px);       /* heavy blur */
+
+
+
+  

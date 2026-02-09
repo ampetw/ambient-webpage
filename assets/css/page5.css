@@ -1,0 +1,33 @@
+.star_12 {
+    background: rgb(255, 255, 0);
+    width: 300px;
+    height: 300px;
+    position: relative;
+    outline: none;
+    border: none;
+    transition: transform 0.8s ease-in-out;
+
+  }
+  
+  .star_12:before,
+  .star_12:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 300px;
+    width: 300px;
+    background: rgb(255, 255, 0);
+  }
+  
+  .star_12:before {
+    transform: rotate(60deg);
+  }
+  .star_12:after {
+    transform: rotate(30deg);
+  }
+
+  .star_12:hover {
+    transform: translateY(300px) rotate(720deg);
+
+  }

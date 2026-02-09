@@ -1,0 +1,42 @@
+body {
+    height: 100vh;             /* full viewport height */
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    margin: 0;                 /* remove default margin */
+    background: #f0f0f0;       /* optional, makes button pop */
+  }
+  
+.mainbox1{
+
+    display: flex;
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    position: relative;
+    background:rgb(35, 66, 180);
+    width:400px;
+    height:400px;
+    vertical-align: top;
+    padding:20px;
+    border-radius: 60%;
+    margin: 20px;
+    border: 10px;
+    border-color: rgb(128, 203, 243);;
+    border-style: dashed;
+    border-width: 45px;
+
+    transition: transform 0.8s ease-in-out;
+}
+.box-link {
+    display: inline-block;
+    text-decoration: none; /* no underline */
+}
+
+.box-link:focus {
+    outline: none;
+}
+
+.mainbox1:hover {
+    transform: rotate(720deg);
+}

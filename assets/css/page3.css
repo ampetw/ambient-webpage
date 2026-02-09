@@ -1,0 +1,36 @@
+body {
+    height: 100vh;             /* full viewport height */
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    margin: 0;                 /* remove default margin */
+    background: #f0f0f0;       /* optional, makes button pop */
+  }
+  
+.btn {
+    display: inline-block;
+    padding: 22px 48px;        /* BIG */
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  
+    color: white;
+    background: linear-gradient(135deg, #5e90db, #cb9be2);
+    border-radius: 50px;
+  
+    box-shadow: 0 10px 25px rgba(37, 6, 172, 0.4);
+    cursor:move;
+  
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      background 0.3s ease;
+  }
+  
+  .btn:hover {
+    transform: translateY(-5px) rotate(360deg);
+    
+    background: linear-gradient(135deg, #ff7b00, #ff1a75); /* NEW gradient on hover */  }
+  
+
+  

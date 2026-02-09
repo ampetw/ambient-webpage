@@ -1,0 +1,44 @@
+
+.square{
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    margin:100px;
+    background: linear-gradient(to left, rgb(200, 200, 236), rgb(12, 190, 36));  
+    opacity: 0.7;
+}
+
+
+
+Body {
+    animation-name: color;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        rgb(195, 228, 4),
+        #a1c4fd,
+        #0aa4ec,
+        rgb(195, 228, 4) /* repeat first color for seamless loop */
+    );
+
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+    0%   { background-position:   0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position:   0% 50%; }
+}
+
